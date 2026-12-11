@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Het Tweede Schoentje</title>
+<meta name="claude:search" content="Fictieve bedankpagina van een verzonnen stichting na een donatie van 50 euro, met een video en een zichtbare Sinterklaasgrap-onthulling dat er niets is afgeschreven. Geen invoervelden. Bedoeld als familiegrap bij een Sinterklaasgedicht.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+<style>
+/* Layout: één smalle kolom: bedankkaart, video, daaronder de grap-onthulling. */
+:root {
+  --bg: #f4f8f7;
+  --surface: #ffffff;
+  --fg: #12302f;
+  --muted: #55706e;
+  --line: #d5e3e0;
+  --brand: #0b5d5e;
+  --brand-fg: #ffffff;
+  --accent: #f2b233;
+  --accent-fg: #2b2100;
+  --ok: #1d8a54;
+  --poster-a: #0b5d5e;
+  --poster-b: #0f7f78;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0c1a1a; --surface: #132626; --fg: #e6f2f0; --muted: #9bb7b3; --line: #254240;
+    --brand: #4fc3b8; --brand-fg: #062321; --ok: #49c486; --poster-a: #0a4a4b; --poster-b: #0d6e69; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0c1a1a; --surface: #132626; --fg: #e6f2f0; --muted: #9bb7b3; --line: #254240;
+  --brand: #4fc3b8; --brand-fg: #062321; --ok: #49c486; --poster-a: #0a4a4b; --poster-b: #0d6e69; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--font-body); font-size: 16px; line-height: 1.5;
+  padding-block: 0 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.wrap { max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
+header { display: flex; align-items: center; gap: 10px; padding-block: 18px 0; }
+.mark { width: 30px; height: 30px; border-radius: 50%; background: var(--accent); display: grid; place-items: center; flex: none; }
+.mark svg { width: 16px; height: 16px; }
+.brandname { font-family: var(--font-display); font-weight: 700; font-size: 19px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 22px 20px; display: flex; flex-direction: column; gap: 16px; }
+.thanks { align-items: center; text-align: center; }
+.check { width: 56px; height: 56px; border-radius: 50%; background: var(--ok); display: grid; place-items: center; }
+.check svg { width: 28px; height: 28px; }
+h1 { font-family: var(--font-display); font-size: 28px; line-height: 1.15; margin: 0; text-wrap: balance; }
+.lead { color: var(--muted); margin: 0; text-wrap: balance; }
+dl { margin: 0; width: 100%; display: grid; gap: 0; border-top: 1px solid var(--line); }
+dl div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+dt { color: var(--muted); }
+dd { margin: 0; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.poster { position: relative; aspect-ratio: 16 / 9; border-radius: 14px; overflow: hidden; background: linear-gradient(135deg, var(--poster-a), var(--poster-b)); color: #fff; }
+.poster svg.scene { position: absolute; inset: 0; width: 100%; height: 100%; }
+.play { position: absolute; inset: 0; display: grid; place-items: center; }
+.play span { width: 64px; height: 64px; border-radius: 50%; background: rgba(255,255,255,.92); display: grid; place-items: center; }
+.play svg { width: 26px; height: 26px; margin-left: 4px; }
+.poster .tag { position: absolute; left: 12px; bottom: 10px; font-size: 13px; font-weight: 600; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+.poster .dur { position: absolute; right: 12px; bottom: 10px; font-size: 12px; background: rgba(0,0,0,.6); padding: 2px 7px; border-radius: 4px; font-variant-numeric: tabular-nums; }
+h2 { font-size: 15px; margin: 0 0 8px; }
+.reveal { align-items: center; text-align: center; gap: 10px; border: 2px dashed var(--accent); }
+.reveal h3 { font-family: var(--font-display); font-size: 26px; margin: 0; }
+.reveal p { margin: 0; text-wrap: balance; }
+.disclaimer { font-size: 13px; color: var(--muted); text-align: center; margin: 0; padding-inline: 8px; text-wrap: balance; }
+.disclaimer b { color: var(--fg); }
+.stamp { display: inline-block; border: 3px solid var(--accent); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 5px 12px; border-radius: 8px; transform: rotate(-3deg); font-size: 13px; }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#2b2100" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4h7v9l5 3v4H6z"/></svg></div>
+    <div class="brandname">Het Tweede Schoentje</div>
+  </header>
+
+  <section class="card thanks">
+    <div class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h1>Bedankt voor je betaling</h1>
+    <p class="lead">Jouw gift van € 50 is ontvangen. Bedankt dat je kinderen helpt.</p>
+    <dl>
+      <div><dt>Bedrag</dt><dd>€ 50,00</dd></div>
+      <div><dt>Doel</dt><dd>Arme kinderen in Afrika</dd></div>
+      <div><dt>Status</dt><dd style="color:var(--ok)">Betaald</dd></div>
+      <div><dt>Referentie</dt><dd>ST-5050</dd></div>
+    </dl>
+  </section>
+
+  <p class="disclaimer"><b>Let op:</b> scan niet zomaar QR-codes. Controleer eerst de link voordat je iets opent, invult of betaalt.</p>
+
+  <section class="card reveal">
+    <span class="stamp">Sinterklaasgrap</span>
+    <h3>Gefopt!</h3>
+    <p>Er is niets betaald en niets afgeschreven. Deze pagina en Het Tweede Schoentje bestaan alleen voor dit gedicht.</p>
+    <p>Sint vond dat jullie wel een beetje spanning verdienden. Op naar de volgende hint.</p>
+  </section>
+</div>
+
+</html>
